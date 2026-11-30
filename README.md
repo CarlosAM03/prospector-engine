@@ -1,5 +1,12 @@
 # Prospector Engine — 0.1.0.dev0
 
+## Cierre académico
+
+Engine participa en PROSPECTOR Academic v1.0.0 mediante el pin exacto indicado en [manifiesto congelado](ACADEMIC-RELEASE-v1.0.0.md). El paquete conserva su versión interna 0.1.0.dev0; no se declara una release estable independiente ni se cambia su API. Service consume el paquete y adapta sus resultados a Batch API v1.
+
+---
+
+
 Paquete Python independiente y síncrono de extracción Google Maps, enriquecimiento
 de websites y normalización. Primera extracción física desde **Prospector CLI v1.0.0**,
 commit congelado `bd50cf7cbba76ccd75517d06037662dff4797b05`, tag anotado
